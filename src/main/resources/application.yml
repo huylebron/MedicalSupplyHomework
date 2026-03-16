@@ -1,0 +1,34 @@
+spring:
+    application:
+        name: MedicalSuppliesManagement
+
+    datasource:
+        url: jdbc:postgresql://localhost:5432/medicalsuplies
+        password: huylebron2828
+        username: postgres
+        driver-class-name: org.postgresql.Driver
+
+    jpa:
+        hibernate:
+          ddl-auto: update
+        show-sql: true
+        properties:
+            hibernate:
+                format_sql: true
+
+
+    jackson:
+        default-property-inclusion: non_null
+
+logging:
+    level:
+        root: info
+        org.springframework.web: info
+        org.hibernate.sql: debug
+        org.hibernate.orm.jdbc.bind: TRACE
+        com.yourpackage.medicalsupplies: DEBUG
+    file:
+        name: logs/application.log
+
+
+
